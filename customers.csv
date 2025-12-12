@@ -1,0 +1,4 @@
+custerid,name,email,address
+1,alice,alice@email.com,123 street a
+2,bob,bob@email.com,456 street b
+3,carol,carol@email.com,789 street c

@@ -1,0 +1,4 @@
+orderid,customerid,date,totalamount
+1,1,01-01-2023,100
+2,2,02-02-2023,150
+3,3,03-03-2023,200
